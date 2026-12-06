@@ -129,16 +129,16 @@ Hands-on notebooks covering theory and practical questions:
 
 ---
 
-<!--
 ## 🤝 Let's Connect
 
-Replace the links below with your own, then remove these comment markers to show this section.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-PROFILE/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@example.com)
+<p>
+  <a href="https://www.linkedin.com/in/prashant-kumar-10645a253/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <!-- To add email, replace the address and remove these comment markers:
+  <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  -->
+</p>
 
 ---
--->
 
 <div align="center">
 
