@@ -3,12 +3,13 @@
 # Hi, I'm Prashant 👋
 
 <a href="https://github.com/prashant7210">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=620&lines=AI+%26+Machine+Learning+Developer;Building+LLM+Agents+and+RAG+Apps;Electronics+%26+Telecommunication+Engineering" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=620&lines=AI+%26+Machine+Learning+Developer;Building+LLM+Agents+and+RAG+Apps;E%26TC+Engineer+%C2%B7+Class+of+2026" alt="Typing intro" />
 </a>
 
 <p>
   <img src="https://img.shields.io/badge/📍%20Gurugram,%20India-0D1117?style=for-the-badge" alt="Location" />
-  <img src="https://img.shields.io/badge/🎓%20E%26TC%20Engineering-0D1117?style=for-the-badge" alt="Education" />
+  <img src="https://img.shields.io/badge/🎓%20E%26TC%20Graduate%20'26-0D1117?style=for-the-badge" alt="Education" />
+  <img src="https://img.shields.io/badge/💼%20Working%20Professional-0D1117?style=for-the-badge" alt="Status" />
   <img src="https://img.shields.io/badge/🤖%20GenAI%20%7C%20ML-0D1117?style=for-the-badge" alt="Focus" />
 </p>
 
@@ -18,9 +19,10 @@
 
 ## 🧑‍💻 About Me
 
-I'm a third-year **Electronics & Telecommunication Engineering** student who builds AI applications, from classical machine-learning pipelines to **LLM agents** and **retrieval-augmented generation (RAG)** systems.
+I'm an **Electronics & Telecommunication Engineering** graduate, now working professionally, who builds AI applications, from classical machine-learning pipelines to **LLM agents** and **retrieval-augmented generation (RAG)** systems.
 
-- 🔭 Currently building **[HealthBot](https://github.com/prashant7210/HealthBot)**, an AI patient-education assistant powered by a LangGraph agent
+<!-- - 💼 Currently working as YOUR ROLE at YOUR COMPANY -->
+- 🔭 Outside work, currently building **[HealthBot](https://github.com/prashant7210/HealthBot)**, an AI patient-education assistant powered by a LangGraph agent
 - 🧠 Focused on **Generative AI, agentic workflows, RAG and end-to-end ML systems**
 - ⚔️ Sharpening problem-solving with **~300 C++ programs** across 77 DSA topics
 - 📚 Completed a hands-on **data-science track**: statistics, EDA, feature engineering, and supervised and unsupervised ML
