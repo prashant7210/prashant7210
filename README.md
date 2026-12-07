@@ -3,7 +3,7 @@
 # Hi, I'm Prashant 👋
 
 <a href="https://github.com/prashant7210">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=620&lines=AI+%26+Machine+Learning+Developer;Building+LLM+Agents+and+RAG+Apps;E%26TC+Engineer+%C2%B7+Class+of+2026" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=620&lines=AI+%26+Machine+Learning+Developer;Building+LLM+Agents+and+RAG+Apps;E%26TC+Engineer'26" alt="Typing intro" />
 </a>
 
 <p>
